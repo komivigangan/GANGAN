@@ -1,0 +1,6 @@
+{
+  "name": "LYCÉE HEDZRANAWOE EDUCONNECT TOGO",
+  "description": "Plateforme numérique moderne de partage de ressources pédagogiques et d'évaluations scolaires en ligne pour le Lycée Hedzranawoe en République Togolaise.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
